@@ -1,25 +1,23 @@
-<h1> Building an ecosystem for messaging & data pipelines </h1>
+# Building an ecosystem for messaging and data pipelines
 
-<p>
+[cursus-io](https://github.com/cursus-io) builds tools for messaging, event
+streaming, and data integration, centered on the Cursus message broker.
 
-[cursus-io](https://github.com/cursus-io/cursus-io) is developing a growing ecosystem of tools centered around lightweight, high-performance messaging infrastructure. 
+## Projects
 
-Starting with cursus, we're expanding to include connectors and utilities that enable robust event streaming and data integration across diverse environments.
-</p>
-
-**The Ecosystem**:
 - [cursus](https://github.com/cursus-io/cursus): core message broker
-- [tabellarius](https://github.com/cursus-io/tabellarius): dedicated CDC connector (first in our expanding toolkit)
+- [tabellarius](https://github.com/cursus-io/tabellarius): change data capture connector
+- [cursus-java](https://github.com/cursus-io/cursus-java): Java client and Spring Boot integration
+- [cursus-python](https://github.com/cursus-io/cursus-python): Python client
 
-## 👋 Getting involved
+## Get involved
 
-Learn more on how you can get involved in the [Contributor Guide](https://github.com/cursus-io/cursus-io/blob/main/community/contributor.md).
+Start with the [contributing guide](https://github.com/cursus-io/.github/blob/main/CONTRIBUTING.md)
+and the documentation in the project you want to contribute to.
+Use that project's issue tracker for bugs, questions, and feature requests.
 
-## 🤝 Help us making this Community safe
-
-We follows the [Code of Conduct](https://github.com/cursus-io/cursus-io/blob/main/CODE_OF_CONDUCT.md). We kindly ask all community members to interact with respect and empathy.
-
-## 🛡️ Reporting Security Incidents
-
-To protect our users and infrastructure, security-related concerns should be handled with care. Please report any vulnerabilities or incidents through our [Security Policy](https://github.com/cursus-io/cursus-io/security/policy).
+Our [community repository](https://github.com/cursus-io/.github) maintains shared
+guidance. Please follow the
+[Code of Conduct](https://github.com/cursus-io/.github/blob/main/CODE_OF_CONDUCT.md)
+when participating in the organization.
 

@@ -1,0 +1,54 @@
+name: Community documentation improvement
+description: Request a correction or improvement to organization community documents.
+title: "[Community docs]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for community documents maintained in
+        [cursus-io/.github](https://github.com/cursus-io/.github).
+        Submit the request in the [community issue tracker](https://github.com/cursus-io/.github/issues).
+        For project documentation, use the affected repository listed in the
+        [project guide](https://github.com/cursus-io/.github/blob/main/CONTRIBUTING.md#choose-a-project).
+  - type: input
+    id: document
+    attributes:
+      label: Community document
+      description: Provide the document URL or path and the relevant section.
+      placeholder: profile/README.md - Get involved
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or missing information
+      description: Explain what is unclear, incorrect, outdated, or missing.
+    validations:
+      required: true
+  - type: textarea
+    id: improvement
+    attributes:
+      label: Suggested improvement
+      description: Describe the proposed wording, correction, or additional guidance.
+    validations:
+      required: true
+  - type: input
+    id: audience
+    attributes:
+      label: Intended readers
+      description: Who would benefit from this improvement?
+      placeholder: New community members, contributors, or maintainers
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: Supporting links or examples
+      description: Include related discussions, broken links, or examples if available.
+  - type: checkboxes
+    id: conduct
+    attributes:
+      label: Code of Conduct
+      options:
+        - label: I agree to follow the [Code of Conduct](https://github.com/cursus-io/.github/blob/main/CODE_OF_CONDUCT.md).
+          required: true

@@ -1,0 +1,62 @@
+name: Community proposal
+description: Suggest an improvement to community participation or organization processes.
+title: "[Community]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for organization-wide community proposals in
+        [cursus-io/.github](https://github.com/cursus-io/.github/issues).
+        For a community documentation correction, use the
+        [documentation improvement form](https://github.com/cursus-io/.github/issues/new?template=documentation_improvement.yml).
+        Send project-specific bugs and product feature requests to the affected
+        repository listed in the [project guide](https://github.com/cursus-io/.github/blob/main/CONTRIBUTING.md#choose-a-project).
+  - type: dropdown
+    id: area
+    attributes:
+      label: Community area
+      options:
+        - Participation and onboarding
+        - Community communication
+        - Community processes
+        - Other community topic
+    validations:
+      required: true
+  - type: textarea
+    id: background
+    attributes:
+      label: Background
+      description: What community need or difficulty would you like to address?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: Describe the change and how community members would use it.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected outcome
+      description: Who would benefit, and how would this improve participation?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Describe other approaches or explain why the current approach is insufficient.
+  - type: textarea
+    id: references
+    attributes:
+      label: Related discussions or examples
+      description: Link existing discussions, issues, or examples that provide context.
+  - type: checkboxes
+    id: conduct
+    attributes:
+      label: Code of Conduct
+      options:
+        - label: I agree to follow the [Code of Conduct](https://github.com/cursus-io/.github/blob/main/CODE_OF_CONDUCT.md).
+          required: true
